@@ -1,0 +1,65 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Acerca de{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/about.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="about">
+  <div class="about-container">
+    <h1>Acerca de Caffeine</h1>
+
+    <div class="about-hero">
+      <img
+        src="https://images.unsplash.com/photo-1511920170033-f8396924c348"
+        alt="Café artesanal"
+      />
+    </div>
+
+    <p>
+      Caffeine nace como un espacio dedicado a la apreciación del café más allá
+      de una simple bebida. Representa una experiencia que une tradición,
+      creatividad y calidad en cada detalle.
+    </p>
+
+    <h2>Nuestra visión</h2>
+
+    <div class="about-section">
+      <img
+        src="https://images.unsplash.com/photo-1447933601403-0c6688de566e"
+        alt="Granos de café"
+      />
+      <p>
+        Ser un referente visual y conceptual en la cultura del café, donde el
+        diseño moderno se combine con el respeto por el origen y el proceso del
+        grano.
+      </p>
+    </div>
+
+    <h2>Nuestra misión</h2>
+
+    <div class="about-section reverse">
+      <img
+        src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd"
+        alt="Café en grano"
+      />
+      <p>
+        Transmitir la esencia del café a través de una experiencia digital
+        atractiva, enfocada en los detalles, la estética y el valor de cada
+        preparación.
+      </p>
+    </div>
+
+    <h2>Inspiración</h2>
+
+    <p>
+      El café ha sido históricamente un punto de encuentro para ideas, diálogos y
+      creatividad. En Caffeine celebramos esa tradición y la proyectamos hacia el
+      futuro.
+    </p>
+  </div>
+</section>
+{% endblock %}

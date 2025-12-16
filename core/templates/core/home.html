@@ -1,0 +1,126 @@
+{% extends 'core/base.html' %} 
+
+{% load static %} 
+
+{% block title%}Inicio{%endblock %} 
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/home.css' %}" />
+{% endblock %} 
+
+{% block content %}
+
+<section class="hero">
+  <h1>Caffeine</h1>
+  <p>El aroma que despierta ideas</p>
+
+  <div class="image-grid">
+    <div class="image-card">
+      <img
+        src="https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+        alt="Café 1"
+      />
+    </div>
+    <div class="image-card">
+      <img
+        src="https://images.unsplash.com/photo-1511920170033-f8396924c348"
+        alt="Café 2"
+      />
+    </div>
+    <div class="image-card">
+      <img
+        src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+        alt="Café 3"
+      />
+    </div>
+  </div>
+</section>
+
+<section class="carousel-section">
+  <h2>Granos seleccionados</h2>
+
+  <div class="carousel">
+    <div class="carousel-track">
+      <img
+        src="https://images.unsplash.com/photo-1447933601403-0c6688de566e"
+        alt=""
+      />
+      <img
+        src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd"
+        alt=""
+      />
+      <img
+        src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9"
+        alt=""
+      />
+      <img
+        src="https://images.unsplash.com/photo-1610632380989-680fe40816c6"
+        alt=""
+      />
+      <img
+        src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd"
+        alt=""
+      />
+    </div>
+  </div>
+</section>
+
+<section class="gallery">
+  <h2>Nuestros cafés</h2>
+
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Café espresso">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="Café latte">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" alt="Café filtrado">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e" alt="Granos de café">
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd" alt="Café tostado">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9" alt="Bolsa de café">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1610632380989-680fe40816c6" alt="Café en grano">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0" alt="Café capuccino">
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Café americano">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1510627498534-cf7e9002facc" alt="Café artesanal">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096" alt="Café oscuro">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e" alt="Café molido">
+    </div>
+
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e" alt="Granos seleccionados">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Café especialidad">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="Café caliente">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" alt="Taza de café">
+    </div>
+  </div>
+</section>
+
+{% endblock %}

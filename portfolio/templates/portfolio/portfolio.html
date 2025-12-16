@@ -1,0 +1,46 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Portafolio{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'portfolio/css/portfolio.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="portfolio">
+  <div class="portfolio-header">
+    <h1>Portafolio</h1>
+    <p>Proyectos y trabajos donde el café y la creatividad se encuentran.</p>
+  </div>
+
+  <div class="portfolio-grid">
+    {% for project in projects %}
+      <article class="project-card">
+        {% if project.image %}
+          <div class="project-image">
+            <img src="{{ project.image.url }}" alt="{{ project.title }}">
+          </div>
+        {% endif %}
+
+        <div class="project-content">
+          <h2>{{ project.title }}</h2>
+          <p>{{ project.description }}</p>
+
+          {% if project.link %}
+            <div class="project-actions">
+              <a href="{{ project.link }}" target="_blank" rel="noopener">
+                Más información
+              </a>
+            </div>
+          {% endif %}
+        </div>
+      </article>
+    {% empty %}
+      <p class="empty-message">Aún no hay proyectos publicados.</p>
+    {% endfor %}
+  </div>
+</section>
+
+{% endblock %}

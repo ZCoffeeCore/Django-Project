@@ -1,0 +1,77 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Contacto{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/contact.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="contact">
+  <div class="contact-container">
+    <h1>Contacto</h1>
+    <p class="contact-intro">
+      ¿Tienes alguna pregunta o deseas comunicarte con nosotros?  
+      Encuentra aquí nuestros canales oficiales.
+    </p>
+
+    <div class="contact-grid">
+
+      <div class="contact-card">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/732/732200.png"
+          alt="Gmail"
+        />
+        <h3>Correo</h3>
+        <p>caffeine.contact@gmail.com</p>
+      </div>
+
+      <div class="contact-card">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/597/597177.png"
+          alt="Teléfono"
+        />
+        <h3>Teléfono</h3>
+        <p>+57 312 456 7890</p>
+      </div>
+
+      <div class="contact-card">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/733/733585.png"
+          alt="WhatsApp"
+        />
+        <h3>WhatsApp</h3>
+        <p>+57 312 456 7890</p>
+      </div>
+
+      <div class="contact-card">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/733/733558.png"
+          alt="Instagram"
+        />
+        <h3>Instagram</h3>
+        <p>@caffeine.oficial</p>
+      </div>
+
+      <div class="contact-card">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+          alt="Facebook"
+        />
+        <h3>Facebook</h3>
+        <p>Caffeine Coffee</p>
+      </div>
+
+      <div class="contact-card">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/5968/5968756.png"
+          alt="Discord"
+        />
+        <h3>Discord</h3>
+        <p>Caffeine Community</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
